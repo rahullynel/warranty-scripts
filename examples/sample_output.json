@@ -1,0 +1,40 @@
+[
+  {
+    "serial": "ABC123",
+    "hostname": "server-01",
+    "asset_id": "ASSET-4521",
+    "warranty_status": "active",
+    "warranty_end": "2027-03-15",
+    "support_level": "4-hour response",
+    "coverage": "parts and labor",
+    "contract_id": "DEL-123456"
+  },
+  {
+    "serial": "XYZ789",
+    "hostname": "server-02",
+    "asset_id": "ASSET-4522",
+    "warranty_status": "active",
+    "warranty_end": "2026-11-22",
+    "support_level": "next-business-day",
+    "coverage": "parts only",
+    "contract_id": "DEL-789012"
+  },
+  {
+    "serial": "DEF456",
+    "hostname": "server-03",
+    "asset_id": "ASSET-4523",
+    "warranty_status": "expired",
+    "warranty_end": "2024-06-30",
+    "support_level": "none",
+    "coverage": "none"
+  },
+  {
+    "serial": "GHI012",
+    "hostname": "workstation-01",
+    "asset_id": "ASSET-4524",
+    "warranty_status": "unknown",
+    "warranty_end": null,
+    "support_level": "unknown",
+    "coverage": "unknown"
+  }
+]

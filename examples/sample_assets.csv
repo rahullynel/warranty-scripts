@@ -1,0 +1,5 @@
+serial,hostname,asset_id
+ABC123,server-01,ASSET-4521
+XYZ789,server-02,ASSET-4522
+DEF456,server-03,ASSET-4523
+GHI012,workstation-01,ASSET-4524
